@@ -1,0 +1,9 @@
+#name	_drive-link
+|is-table-with-template
+
+||head-columns: name
+||row-template: <tr><td><a class="navigable" name="%name%" target="_blank" href="%_drive-link%">%name%</a></td></tr>
+
+
+matchstick	https://drive.google.com/file/d/1zxpUB2FTlOWs1QKm5xfLICGY3w9vduj-/view?usp=drive_link
+stones	https://drive.google.com/file/d/1brJfZSjk5ONsEqz_kKiwA8q6PAAYkHTB/view?usp=drive_link
