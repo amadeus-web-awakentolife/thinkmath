@@ -1,0 +1,11 @@
+#File	Title	Description	Group	Folder
+|is-table-with-template
+||no-content-box: yes
+||use-a-bootstrap-row: yes
+||use-a-custom-head: yes
+||head-template: ALLARTICLES-HAUTO
+||bs-use-enricher: yes
+||bs-template: ARTICLE-HAUTO-BOX<h3>%Title%</h3><img class="img-fluid" title="%File%" src="%cdn%%Folder%/%File%" /> JUSTBR%Description% <hr /><div class="text-end fs-italic">%Group%</div>ARTICLE-CLOSE
+
+|tmf-pattern.jpg	Math Patterns	Some patterns that intrigue	General	gallery
+|tmf-geometry.jpg	Math Geometry	Geometry of shapes	Concepts	gallery

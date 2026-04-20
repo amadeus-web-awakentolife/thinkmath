@@ -2,15 +2,15 @@
 $items = [
 	[
 		'template' => 'notices',
-		'link1' => '#', 'img1' => replaceHtml('%site-base%notices/assets/tmf-presentations.jpg'),
-		'link2' => '#', 'img2' => replaceHtml('%site-base%notices/assets/tmf-best-question.jpg'),
+		'link1' => '#', 'img1' => replaceHtml('%cdn%events/tmf-presentations.jpg'),
+		'link2' => '#', 'img2' => replaceHtml('%cdn%events/tmf-best-question.jpg'),
 		'center-heading' => 'Join us',
 		'center-paragraph' => replaceHtml('%siteName% invites Math enthusiasts to partner with us to further the cause of spreading math education.'),
 	],
 	[
 		'template' => 'headline',
 		'introduction' => 'We are a group of Math advocates across professions, together offering our time, effort, energies to spread seamless friendly Math education. We offer supportive resources, workshops and resource room experiences for Math educators and students.',
-		'image' => replaceHtml('%site-base%assets/tmf-pattern.jpg'),
+		'image' => replaceHtml('%cdn%home/tmf-pattern.jpg'),
 		'trust' => 'Trusted by Math teachers, professionals and schools in India',
 		'stats1' => '25 reputed Math experts',
 		'stats2' => '150 schools signed up',
@@ -39,12 +39,12 @@ $items = [
 	[
 		'template' => 'who-we-are',
 		'lead-heading' => 'Lead Team',
-		'lead1' => getLink('Vidya Shankar Chakravarthy', 'https://www.linkedin.com/in/vidya-shankar-chakravarthy/', '', true),
-		'lead2' => getLink('Sadagopan Rajesh', 'https://www.linkedin.com/in/sadagopan-rajesh/', '', true),
+		'lead1' => getLink('Vidya Shankar Chakravarthy', getHtmlVariable('url') . 'sr-and-vsc/', '', true),
+		'lead2' => getLink('Sadagopan Rajesh', getHtmlVariable('url') . 'sr-and-vsc/#rajesh', '', true),
 		'people-heading' => 'Resource persons',
 		'people1' => 'Math enthusiasts from all fields with innovative teaching methods',
 		'people2' => 'College and high school students with a deep interest in Math learning and teaching',
-		'image' => replaceHtml('%site-base%assets/tmf-geometry.jpg'),
+		'image' => replaceHtml('%cdn%home/tmf-geometry.jpg'),
 	],
 	[
 		'template' => 'plans',

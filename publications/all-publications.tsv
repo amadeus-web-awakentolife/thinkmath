@@ -1,0 +1,11 @@
+#Title_urlized	Description
+|is-table-with-template
+||no-content-box: yes
+||use-a-bootstrap-row: yes
+||use-a-custom-head: yes
+||head-template: ALLARTICLES-HAUTO
+||bs-use-enricher: yes
+||bs-template: ARTICLE-HAUTO-BOX<h3><a href="%url%%Title_urlized%">%Title_humanized%</a></h3>%Description%ARTICLE-CLOSE
+
+2026-04	The Think Math Foundation newletter of Apr
+2026-05	The Think Math Foundation newletter of May
