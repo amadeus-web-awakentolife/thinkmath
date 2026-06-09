@@ -1,11 +1,11 @@
 #key	value
 name	Think Math Foundation
 owned-by	AwakenToLife.org
-byline	Constant Conscious Education
+byline	Make friends with Maths
 
 safeName	thinkmath
 iconName	ThinkMath.in
-footer-message	Make friends with maths
+footer-message	Make friends with Maths
 
 siteMenuName	TMF Home
 ChatraID	none
@@ -13,7 +13,7 @@ ChatraID	none
 mediakit	?content=FFECE7&paler=fffafa&sticky-menu=9B7370&node=B9D3E4&heading=EACDC8&footer=91746F&dont-round-logo=1
 fonts	cursive=Eagle+Lake&menu=Quintessential&menu-size=1.5rem&menu-height=44px
 
-sections	main-mentors, resource-persons, More: jobs+publications+events
+sections	main-mentors, resource-persons, More: resources+jobs+publications+events
 
 phone	+91-94446-06456
 whatsapp	919444606456
@@ -21,7 +21,7 @@ whatsapp	919444606456
 email	thinkmathfoundation@gmail.com
 address	C2, Balambika apartments,<br />4th street, Nehru nagar<br />Chennai 600 020, TN, India
 
-local-url	http://localhost/vidya/thinkmath/
+local-url	http://localhost/for/vidya/thinkmath/
 live-url	https://thinkmath.in/
 showIn	organizations
 year	2026

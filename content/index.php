@@ -2,8 +2,8 @@
 $items = [
 	[
 		'template' => 'notices',
-		'link1' => '#', 'img1' => replaceHtml('%cdn%events/tmf-presentations.jpg'),
-		'link2' => '#', 'img2' => replaceHtml('%cdn%events/tmf-best-question.jpg'),
+		'link1' => replaceHtml(prepareLinks('%cdn%events/thinkmath-cmi-30th-june-mou-signing.jpg~~TARGETNEW')), 'img1' => replaceHtml('%cdn%events/thinkmath-cmi-30th-june-mou-signing.jpg'),
+		'link2' => replaceHtml(prepareLinks('%cdn%events/tmf-best-question.jpg~~TARGETNEW')), 'img2' => replaceHtml('%cdn%events/tmf-best-question.jpg?fver=2'),
 		'center-heading' => 'Join us',
 		'center-paragraph' => replaceHtml('%siteName% invites Math enthusiasts to partner with us to further the cause of spreading math education.'),
 	],
